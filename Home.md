@@ -1,4 +1,5 @@
 ccd10 wiki!
+
 Creating an application to manage a CCD SBIG Camera.
 
 > **Status:** 
