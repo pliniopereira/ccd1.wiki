@@ -14,8 +14,6 @@ Creating an application to manage a CCD SBIG Camera.
 <br>
 
 -----
-This project is maintained by [Plínio Pereira](https://github.com/pliniopereira) and [Hideki Inoue](https://github.com/hiyoku)
-
 ## License
 
 [![GPL-3.0](https://www.gnu.org/graphics/gplv3-127x51.png)](https://www.gnu.org/licenses/quick-guide-gplv3.html)
