@@ -9,8 +9,8 @@ Creating an application to manage a CCD SBIG Camera.
 
 ## Recursos:
 
-<li><a href="https://github.com/pliniopereira/ccd10/blob/master/INSTALACAO.md">Manual de instalação</a></li>
-<li><a href="https://github.com/pliniopereira/ccd10/blob/master/MANUAL.md">Manual de uso</a></li>
+<li><a href="https://github.com/pliniopereira/ccd10/wiki/Manual-de-instala%C3%A7%C3%A3o">Manual de instalação</a></li>
+<li><a href="https://github.com/pliniopereira/ccd10/wiki/Manual-de-uso">Manual de uso</a></li>
 <br>
 
 -----
