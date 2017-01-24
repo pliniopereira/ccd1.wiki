@@ -2,9 +2,8 @@ Manual para uso do Manager CCD10.
 
 ---
 
-![Manager CC10](https://raw.githubusercontent.com/pliniopereira/ccd10/master/doc/img/Sele%C3%A7%C3%A3o_009.png)
-
 <!-- toc -->
+  * [Manager CCD10](managerccd10)
   * [Conectar](#conectar)
   * [Modos de operação](#modosdeoperacao)
     * [Manual](#manual)
@@ -15,6 +14,24 @@ Manual para uso do Manager CCD10.
     * [Camera Settings](#camerasettings)
 
 <!-- toc stop -->
+
+---
+# Manager CCD10
+![Manager CCD10](https://github.com/pliniopereira/ccd10/blob/master/doc/img/CCD_Controller_1.0.0.png)
+
+1. Toolbar para acesso ao File, Connection, Operation Mode e Options.
+
+2. Mostra o horário em Universal Time Coordinated(UTC).
+
+3. Mostra os dados do observatório.
+
+4. Mostra as posições do Sol, Lua e a fase da Lua.
+
+5. Mostra os dados câmera, bem como se o sistema de refrigeração está ligado e sua temperatura.
+
+6. Mostra o status da operação, em verde que está em observação, vermelho tem algum erro e amarelo em standby.
+
+7. Mostra a última imagem tirada.
 
 ---
 
@@ -37,7 +54,7 @@ Manual para uso do Manager CCD10.
 
 ## Automático
 Automático:
-> Fica em standby até que a posição da lua e do sol atingirem um posicionamento ideial, espera temperatura definida ou apos 10 minutos.
+> Fica em standby até que a posição da Lua e do Sol atingirem um posicionamento ideal, espera temperatura definida ou apos 10 minutos.
 
 
 ---
@@ -59,29 +76,30 @@ Automático:
 
 ## Project Settings
 ![Project Settings](https://raw.githubusercontent.com/pliniopereira/ccd10/master/doc/img/Project%20Settings_020.png)
->Project Name: Define o nome do projeto.
 
->Site ID:
+> Project Name: Define o nome do projeto.
 
->Imager ID:
+> Site ID: Local do observatório, defini o nome do diretório e da imagem.
 
->Latitude(°):
+> Imager ID: 
 
->Longitude(°):
+> Latitude(°): Define a latitude do observatório.
 
->Elevation(m):
+> Longitude(°): Define a longitude do observatório.
 
->Pressure(mb):
+> Elevation(m): Define a altitude em metros do local do observatório.
 
->Temperature(°):
+> Pressure(mb): Define a pressão atmosférica em milibares do local do observatório.
 
->Max Solar Elevation(°):
+> Temperature(°): Define a temperatura do local do observatório.
 
->Ignore Lunar Position:
+> Max Solar Elevation(°):
 
->Max Lunar Elevation(°):
+> Ignore Lunar Position: Ignora a posição da Lua no modo automático.
 
->Max Lunar Phase(%):
+> Max Lunar Elevation(°):
+
+> Max Lunar Phase(%):
 
 > Botão: Save: Salva com os dados nos campos.
 
@@ -122,7 +140,3 @@ Configurações da camera.
 > Botão: Clear: Limpa os campos.
 
 > Botão: Cancel: Fecha a janela sem salvar.
-
-
-#References
-###
