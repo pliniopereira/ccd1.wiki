@@ -1,7 +1,9 @@
 Instalação testada no Linux Mint 18.1.
 
 <!-- toc -->
+
 ##Used:
+  * [python-sbigudrv 0.5](#python-sbigudrv0.5)
   * [Python 3.5](#python3.5)
   * [PyQt5](#pyqt5)
   * [Numpy](#numpy)
@@ -16,8 +18,17 @@ Instalação testada no Linux Mint 18.1.
 <!-- toc stop -->
 
 Instalação dos drivers da câmera:
-Descrição: Drivers encontrados no site da empresa.
-Contatos da empresa: Web: ​ www.sbig.com​ E-mail: sbig@sbig.com
+<h1 id="python-sbigudrv0.5">python-sbigudrv 0.5</h1>
+Descrição: Python wrappers for SBIG (tm) Universal Driver.
+
+Author: [Paulo Henrique Silva](mailto:ph.silva@gmail.com), [Astrophysics Group](http://www.astro.ufsc.br/), 
+[Universidade Federal de Santa Catarina](http://ufsc.br/).
+
+Fonte: <https://pypi.python.org/pypi/python-sbigudrv/0.5>
+
+Obs: Contatos da empresa fornecedora da Sbig: 
+
+Web: ​ www.sbig.com​ E-mail: sbig@sbig.com
 
 Resumo:
 ``` 
@@ -25,7 +36,8 @@ sudo apt-get install python3
 
 sudo apt-get install python3-pyqt5 python3-numpy python3-pyfits python3-scipy python3-ephem libusb-1.0-0-dev libusb-dev fxload msttcorefonts
 ``` 
-# Python 3.5
+<h1 id="python3.5">Python 3.5</h1>
+
 Instalação no terminal:
 ``` 
 sudo apt-get install python3
@@ -110,7 +122,9 @@ Instalação no terminal:
 sudo apt-get install python3-ephem
 ``` 
 --------------------------------------------------------------------------------------------------------------
-# libusb-1.0-0-dev
+
+<h1 id="libusb-1.0-0-dev">libusb-1.0-0-dev</h1>
+
 Descrição: ​ libusb​ is a C library that provides generic access to USB devices. It is intended to be used by developers to facilitate the production of applications that communicate with USB hardware.
 It is ​ portable​ : Using a single cross-platform API, it provides access to USB devices on Linux, OS X, Windows, Android, OpenBSD, etc.
 It is ​ user-mode​ : No special privilege or elevation is required for the application to communicate with a device.
@@ -143,7 +157,7 @@ Instalação no terminal:
 sudo apt-get install fxload
 ``` 
 # msttcorefonts
-Descrição: The TrueType core fonts for the web that were once available from http://www.microsoft.com typography/fontpack/. The port is constructedso that theactual fonts are downloaded from Sourceforge's site atbuild time so this port does not 'redistribute' the fonts, it justmakes it easy to install them on an OpenBSD system.
+Descrição: The TrueType core fonts for the web that were once available from <http://www.microsoft.com> typography/fontpack/. The port is constructedso that theactual fonts are downloaded from Sourceforge's site atbuild time so this port does not 'redistribute' the fonts, it justmakes it easy to install them on an OpenBSD system.
 Source: ​ http://ports.su/fonts/msttcorefonts
 
 Usado na classe: [utils/camera/SbigDriver.py](https://github.com/pliniopereira/ccd10/blob/master/src/utils/camera/SbigDriver.py) para desenhar na imagem os dados.
