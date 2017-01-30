@@ -1,6 +1,7 @@
-ccd10 wiki!
-
-Creating an application to manage a CCD SBIG Camera.
+CCD10 Manager é um software para o controle e automatização das observações feitas com a Sbig,
+através de uma interface intuitiva será disponibilizado campos para uma maior personalização e controle, 
+como temperatura da câmera para inicio da observação, abertura do shooter, tempo de exposição e um painel para personalização
+do diretório onde as imagens serão salvas e seus respectivos nomes.
 
 > **Status:** 
 -----
@@ -9,11 +10,13 @@ Creating an application to manage a CCD SBIG Camera.
 
 ## Recursos:
 
-<li><a href="https://github.com/pliniopereira/ccd10/wiki/Manual-de-instala%C3%A7%C3%A3o">Manual de instalação</a></li>
-<li><a href="https://github.com/pliniopereira/ccd10/wiki/Manual-de-uso">Manual de uso</a></li>
+<li><a href="https://github.com/pliniopereira/ccd10/blob/master/INSTALACAO.md">Manual de instalação</a></li>
+<li><a href="https://github.com/pliniopereira/ccd10/blob/master/MANUAL.md">Manual de uso</a></li>
 <br>
 
 -----
+This project is maintained by [Plínio Pereira](https://github.com/pliniopereira) and [Hideki Inoue](https://github.com/hiyoku)
+
 ## License
 
 [![GPL-3.0](https://www.gnu.org/graphics/gplv3-127x51.png)](https://www.gnu.org/licenses/quick-guide-gplv3.html)
